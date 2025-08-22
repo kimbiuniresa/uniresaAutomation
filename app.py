@@ -70,8 +70,14 @@ class EmailAutomation:
             msg.attach(MIMEText(content, 'html'))
             
             # Create SMTP session
+            logging.info(f"Connecting to SMTP server: {self.config.SMTP_SERVER}:{self.config.SMTP_PORT}")
             server = smtplib.SMTP(self.config.SMTP_SERVER, self.config.SMTP_PORT)
+            # server.set_debuglevel(1)  # Disabled debugging for cleaner logs
+            
+            logging.info("Starting TLS encryption...")
             server.starttls()  # Enable security
+            
+            logging.info(f"Attempting login with user: {self.config.EMAIL_USER}")
             server.login(self.config.EMAIL_USER, self.config.EMAIL_PASSWORD)
             
             # Send email
