@@ -52,7 +52,13 @@ pip install -r requirements.txt
 ```
 
 ### 3. Configure Email Settings
-Edit the `.env` file with your email credentials:
+Copy the environment template and configure your credentials:
+
+```bash
+cp .env.example .env
+```
+
+Then edit the `.env` file with your email credentials:
 
 ```env
 # Email Configuration
