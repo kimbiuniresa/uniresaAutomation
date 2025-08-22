@@ -1,0 +1,962 @@
+2025-08-21 17:04:49,802 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.200:5000
+2025-08-21 17:04:49,802 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-21 17:04:49,804 - INFO -  * Restarting with stat
+2025-08-21 17:04:50,427 - WARNING -  * Debugger is active!
+2025-08-21 17:04:50,437 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:05:12,681 - INFO - 127.0.0.1 - - [21/Aug/2025 17:05:12] "GET /?id=6caeb811-afed-43ff-9a90-629a295bba08&vscodeBrowserReqId=1755792312662 HTTP/1.1" 200 -
+2025-08-21 17:05:47,038 - INFO - 127.0.0.1 - - [21/Aug/2025 17:05:47] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:05:52,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:05:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:05:57,059 - INFO - 127.0.0.1 - - [21/Aug/2025 17:05:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:02,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:07,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:12,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:17,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:22,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:27,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:32,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:37,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:42,062 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:47,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:52,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:06:57,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:06:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:02,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:07,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:12,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:17,059 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:22,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:27,060 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:32,061 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:37,062 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:42,062 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:47,062 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:52,063 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:07:57,064 - INFO - 127.0.0.1 - - [21/Aug/2025 17:07:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:02,064 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:07,065 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:12,066 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:17,067 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:22,067 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:27,064 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:32,067 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:36,963 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:36] "GET / HTTP/1.1" 200 -
+2025-08-21 17:08:37,075 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:39,540 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-21 17:08:42,066 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:43,765 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:43] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:08:47,067 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:48,964 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:48] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:52,066 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:53,964 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:53] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:54,972 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:54] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:08:57,066 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:08:58,963 - INFO - 127.0.0.1 - - [21/Aug/2025 17:08:58] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:09:02,068 - INFO - 127.0.0.1 - - [21/Aug/2025 17:09:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:09:03,964 - INFO - 127.0.0.1 - - [21/Aug/2025 17:09:03] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:04,581 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.200:5000
+2025-08-21 17:34:04,582 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-21 17:34:04,583 - INFO -  * Restarting with stat
+2025-08-21 17:34:05,128 - WARNING -  * Debugger is active!
+2025-08-21 17:34:05,143 - INFO -  * Debugger PIN: 891-405-309
+2025-08-21 17:34:05,697 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:07,153 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:12,154 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:17,154 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:22,155 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:27,154 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:32,154 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:37,152 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:34:37,848 - INFO - 127.0.0.1 - - [21/Aug/2025 17:34:37] "GET /?id=6caeb811-afed-43ff-9a90-629a295bba08&vscodeBrowserReqId=1755794077824 HTTP/1.1" 200 -
+2025-08-21 17:37:10,027 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:10] "GET / HTTP/1.1" 200 -
+2025-08-21 17:37:27,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:27] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:37:32,920 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:37:33,960 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:33] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:37:37,914 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:37:42,914 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:37:47,914 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:37:52,916 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:37:57,914 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:37:58,719 - INFO - 127.0.0.1 - - [21/Aug/2025 17:37:58] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:38:02,915 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:07,915 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:12,915 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:17,916 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:22,913 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:27,824 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:32,824 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:37,823 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:42,824 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:47,824 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:52,824 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:38:57,825 - INFO - 127.0.0.1 - - [21/Aug/2025 17:38:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:02,823 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:07,823 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:12,825 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:18,559 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:18] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:22,822 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:30,166 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:32,822 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:39:37,822 - INFO - 127.0.0.1 - - [21/Aug/2025 17:39:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:40:31,444 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.200:5000
+2025-08-21 17:40:31,450 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-21 17:40:31,452 - INFO -  * Restarting with stat
+2025-08-21 17:40:31,943 - WARNING -  * Debugger is active!
+2025-08-21 17:40:31,957 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:40:34,163 - INFO - 127.0.0.1 - - [21/Aug/2025 17:40:34] "GET / HTTP/1.1" 200 -
+2025-08-21 17:40:46,478 - INFO - 127.0.0.1 - - [21/Aug/2025 17:40:46] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:40:51,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:40:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:40:56,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:40:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:01,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:06,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:11,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:16,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:21,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:26,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:31,662 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:36,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:41,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:46,593 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:51,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:41:56,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:41:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:01,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:06,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:11,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:16,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:21,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:26,593 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:31,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:36,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:41,599 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:46,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:51,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:42:56,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:42:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:01,662 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:06,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:11,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:16,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:21,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:26,592 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:31,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:36,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:41,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:46,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:51,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:43:56,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:43:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:01,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:06,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:11,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:16,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:21,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:26,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:31,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:36,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:41,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:46,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:51,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:44:56,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:44:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:01,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:06,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:11,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:16,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:21,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:26,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:31,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:36,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:41,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:47,388 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:51,688 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:45:51,728 - INFO - 127.0.0.1 - - [21/Aug/2025 17:45:51] "[31m[1mPOST /upload-dataset HTTP/1.1[0m" 400 -
+2025-08-21 17:46:00,567 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:01,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:07,353 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:11,587 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:16,677 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:21,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:26,588 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:31,587 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:36,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:41,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:46,587 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:51,588 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:46:56,587 - INFO - 127.0.0.1 - - [21/Aug/2025 17:46:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:01,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:06,587 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:11,587 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:16,588 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:21,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:26,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:31,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:36,590 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:47:37,380 - INFO - 127.0.0.1 - - [21/Aug/2025 17:47:37] "[31m[1mPOST /upload-dataset HTTP/1.1[0m" 400 -
+2025-08-21 17:49:04,777 - INFO - 127.0.0.1 - - [21/Aug/2025 17:49:04] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:49:06,589 - INFO - 127.0.0.1 - - [21/Aug/2025 17:49:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:49:11,716 - INFO - 127.0.0.1 - - [21/Aug/2025 17:49:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:49:16,588 - INFO - 127.0.0.1 - - [21/Aug/2025 17:49:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:49:17,903 - INFO - 127.0.0.1 - - [21/Aug/2025 17:49:17] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:50:31,314 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:50:31,591 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:50:33,640 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:33] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:50:38,767 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:38] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:50:43,768 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:43] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:50:48,767 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:48] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:50:50,367 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:50] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:50:53,766 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:53] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:50:58,768 - INFO - 127.0.0.1 - - [21/Aug/2025 17:50:58] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:04,350 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:04] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:09,351 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:09] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:13,525 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:13] "GET / HTTP/1.1" 200 -
+2025-08-21 17:51:14,359 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:15,760 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:15] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:51:19,350 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:20,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:25,356 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:25,945 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:30,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:31,324 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:31,714 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:31] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:51:34,507 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:35,784 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:39,519 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:40,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:44,549 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:45,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:49,500 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:50,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:53,872 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:53] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:55,783 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:51:59,350 - INFO - 127.0.0.1 - - [21/Aug/2025 17:51:59] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:00,783 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:05,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:10,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:14,368 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:15,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:20,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:25,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:30,783 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:35,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:40,780 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:45,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:50,783 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:52:55,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:52:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:00,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:03,014 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:53:03,139 - INFO -  * Restarting with stat
+2025-08-21 17:53:04,052 - WARNING -  * Debugger is active!
+2025-08-21 17:53:04,061 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:53:05,784 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:10,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:14,756 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:15,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:20,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:25,783 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:30,781 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:35,782 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:40,783 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:45,776 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:50,772 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:55,769 - INFO - 127.0.0.1 - - [21/Aug/2025 17:53:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:53:58,137 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:53:58,240 - INFO -  * Restarting with stat
+2025-08-21 17:53:58,774 - WARNING -  * Debugger is active!
+2025-08-21 17:53:58,787 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:54:00,767 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:00,862 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:54:00,951 - INFO -  * Restarting with stat
+2025-08-21 17:54:01,484 - WARNING -  * Debugger is active!
+2025-08-21 17:54:01,492 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:54:05,766 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:09,039 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:09] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:54:14,086 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:14,346 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:19,369 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:24,084 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:29,085 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:34,086 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:36,652 - ERROR - Error uploading dataset: 'utf-8' codec can't decode byte 0xeb in position 3429: invalid continuation byte
+2025-08-21 17:54:36,779 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:36] "[35m[1mPOST /upload-dataset HTTP/1.1[0m" 500 -
+2025-08-21 17:54:42,828 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:44,083 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:49,084 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:49,319 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:49] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:54:54,412 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:54] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:54:59,406 - INFO - 127.0.0.1 - - [21/Aug/2025 17:54:59] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:02,354 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:02] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:55:09,199 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:09] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:14,352 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:14,406 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:19,406 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:24,406 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:29,406 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:31,569 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:55:31,699 - INFO -  * Restarting with stat
+2025-08-21 17:55:32,801 - WARNING -  * Debugger is active!
+2025-08-21 17:55:32,811 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:55:34,414 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:39,405 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:44,406 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:48,133 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:55:48,217 - INFO -  * Restarting with stat
+2025-08-21 17:55:48,797 - WARNING -  * Debugger is active!
+2025-08-21 17:55:48,804 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:55:49,411 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:55:50,882 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:55:51,026 - INFO -  * Restarting with stat
+2025-08-21 17:55:51,673 - WARNING -  * Debugger is active!
+2025-08-21 17:55:51,680 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:55:54,336 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:54] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:55:59,385 - INFO - 127.0.0.1 - - [21/Aug/2025 17:55:59] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:04,383 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:04] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:08,868 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:08] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:56:14,066 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:14,344 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:14,379 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:19,381 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:24,381 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:29,409 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:34,381 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:37,567 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:56:37,660 - INFO -  * Restarting with stat
+2025-08-21 17:56:38,197 - WARNING -  * Debugger is active!
+2025-08-21 17:56:38,204 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:56:39,381 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:44,380 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:49,381 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:49,440 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 17:56:49,530 - INFO -  * Restarting with stat
+2025-08-21 17:56:50,021 - WARNING -  * Debugger is active!
+2025-08-21 17:56:50,028 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:56:54,380 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:54] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:56:57,737 - INFO - 127.0.0.1 - - [21/Aug/2025 17:56:57] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:57:02,812 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:07,810 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:09,665 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:09] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 17:57:14,342 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:20,116 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:22,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:27,812 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:32,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:37,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:42,812 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:47,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:52,810 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:57:57,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:57:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:02,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:07,809 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:12,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:14,339 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:17,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:22,812 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:27,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:32,810 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:37,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:42,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:47,810 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:52,811 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:58:57,810 - INFO - 127.0.0.1 - - [21/Aug/2025 17:58:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:59:11,453 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.200:5000
+2025-08-21 17:59:11,453 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-21 17:59:11,454 - INFO -  * Restarting with stat
+2025-08-21 17:59:12,098 - WARNING -  * Debugger is active!
+2025-08-21 17:59:12,107 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 17:59:12,163 - INFO - 127.0.0.1 - - [21/Aug/2025 17:59:12] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 17:59:14,334 - INFO - 127.0.0.1 - - [21/Aug/2025 17:59:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:59:17,446 - INFO - 127.0.0.1 - - [21/Aug/2025 17:59:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:59:22,208 - INFO - 127.0.0.1 - - [21/Aug/2025 17:59:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 17:59:23,560 - INFO - 127.0.0.1 - - [21/Aug/2025 17:59:23] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:00:14,333 - INFO - 127.0.0.1 - - [21/Aug/2025 18:00:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:01:14,327 - INFO - 127.0.0.1 - - [21/Aug/2025 18:01:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:01:53,108 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:01:53,201 - INFO -  * Restarting with stat
+2025-08-21 18:01:53,829 - WARNING -  * Debugger is active!
+2025-08-21 18:01:53,836 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:01:57,410 - INFO - 127.0.0.1 - - [21/Aug/2025 18:01:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:01:57,419 - INFO - 127.0.0.1 - - [21/Aug/2025 18:01:57] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 18:02:02,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:02:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:02:07,474 - INFO - 127.0.0.1 - - [21/Aug/2025 18:02:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:02:08,497 - INFO - 127.0.0.1 - - [21/Aug/2025 18:02:08] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:02:14,328 - INFO - 127.0.0.1 - - [21/Aug/2025 18:02:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:10,138 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:12,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:14,332 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:17,475 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:22,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:27,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:32,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:37,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:38,902 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:03:39,003 - INFO -  * Restarting with stat
+2025-08-21 18:03:39,605 - WARNING -  * Debugger is active!
+2025-08-21 18:03:39,612 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:03:42,474 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:47,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:52,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:57,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:03:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:03:59,999 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:04:00,097 - INFO -  * Restarting with stat
+2025-08-21 18:04:00,737 - WARNING -  * Debugger is active!
+2025-08-21 18:04:00,745 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:04:02,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:07,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:12,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:14,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:17,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:22,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:27,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:32,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:37,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:42,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:47,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:52,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:04:57,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:04:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:02,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:07,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:12,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:14,336 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:17,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:22,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:27,470 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:32,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:37,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:42,473 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:47,472 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:52,470 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:05:56,590 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-08-21 18:05:57,475 - INFO - 127.0.0.1 - - [21/Aug/2025 18:05:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:02,471 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:05,177 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:05] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 18:06:05,227 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:05] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-08-21 18:06:10,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:14,325 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:15,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:17,357 - INFO - Received file: sample-data-Hotels.csv
+2025-08-21 18:06:17,358 - INFO - File saved to uploads/sample-data-Hotels.csv
+2025-08-21 18:06:17,372 - INFO - Dataset loaded: 10 rows, 22 columns
+2025-08-21 18:06:17,372 - INFO - Missing required columns: []
+2025-08-21 18:06:17,375 - INFO - Upload successful: 10 hotels, 22 columns
+2025-08-21 18:06:17,375 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:17] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:06:20,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:25,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:30,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:35,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:38,467 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:06:38,467 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:06:38,469 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,470 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,470 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,471 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,471 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,471 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,472 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,472 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,473 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,474 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:06:38,474 - INFO - Bulk email campaign completed. Sent: 0, Failed: 0
+2025-08-21 18:06:38,475 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:38] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:06:40,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:45,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:50,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:06:55,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:06:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:00,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:04,225 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:07:04,225 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:07:04,226 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,226 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,227 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,227 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,228 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,228 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,229 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,229 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,229 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,230 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:07:04,230 - INFO - Bulk email campaign completed. Sent: 0, Failed: 0
+2025-08-21 18:07:04,230 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:04] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:07:05,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:10,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:14,331 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:15,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:20,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:25,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:30,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:35,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:40,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:45,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:50,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:07:55,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:07:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:00,286 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:05,286 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:10,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:14,325 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:15,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:20,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:25,286 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:30,287 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:35,286 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:40,286 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:45,291 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:50,296 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:08:55,301 - INFO - 127.0.0.1 - - [21/Aug/2025 18:08:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:09:00,303 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:09:05,304 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:05] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:09:06,864 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:06] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 18:09:06,917 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-08-21 18:09:11,925 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:09:14,458 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:09:16,926 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:09:18,136 - INFO - Received file: sample-data-Hotels.csv
+2025-08-21 18:09:18,137 - INFO - File saved to uploads/sample-data-Hotels.csv
+2025-08-21 18:09:18,147 - INFO - Dataset loaded: 10 rows, 22 columns
+2025-08-21 18:09:18,147 - INFO - Missing required columns: []
+2025-08-21 18:09:18,148 - INFO - Upload successful: 10 hotels, 22 columns
+2025-08-21 18:09:18,149 - INFO - 127.0.0.1 - - [21/Aug/2025 18:09:18] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:10:14,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:10:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:11:14,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:11:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:12:14,344 - INFO - 127.0.0.1 - - [21/Aug/2025 18:12:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:12:45,547 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:12:45,644 - INFO -  * Restarting with stat
+2025-08-21 18:12:46,680 - WARNING -  * Debugger is active!
+2025-08-21 18:12:46,688 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:12:48,757 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:12:48,858 - INFO -  * Restarting with stat
+2025-08-21 18:12:49,484 - WARNING -  * Debugger is active!
+2025-08-21 18:12:49,492 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:12:56,429 - INFO - 127.0.0.1 - - [21/Aug/2025 18:12:56] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 18:12:56,464 - INFO - 127.0.0.1 - - [21/Aug/2025 18:12:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-08-21 18:13:01,465 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:06,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:11,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:13,655 - INFO - Received file: sample-data-Hotels.csv
+2025-08-21 18:13:13,656 - INFO - File saved to uploads/sample-data-Hotels.csv
+2025-08-21 18:13:13,670 - INFO - Dataset loaded: 10 rows, 22 columns
+2025-08-21 18:13:13,670 - INFO - Missing required columns: []
+2025-08-21 18:13:13,672 - INFO - Upload successful: 10 hotels, 22 columns
+2025-08-21 18:13:13,673 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:13] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:13:14,348 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:15,927 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:13:15,928 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:13:15,928 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,929 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,929 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,930 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,931 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,931 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,932 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,932 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,932 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,933 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:13:15,933 - INFO - Bulk email campaign completed. Sent: 0, Failed: 0
+2025-08-21 18:13:15,933 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:15] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:13:16,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:21,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:26,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:31,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:36,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:41,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:46,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:51,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:13:56,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:13:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:01,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:06,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:11,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:14,343 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:16,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:21,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:26,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:29,426 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:14:29,426 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:14:29,427 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,427 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,427 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,428 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,428 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,428 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,429 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,430 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,430 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,431 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:14:29,431 - INFO - Bulk email campaign completed. Sent: 0, Failed: 0
+2025-08-21 18:14:29,431 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:29] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:14:31,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:36,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:41,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:46,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:51,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:14:56,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:14:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:01,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:06,463 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:08,363 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:15:08,363 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:15:08,364 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,364 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,365 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,365 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,365 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,366 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,366 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,366 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,367 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,367 - ERROR - Error preparing email content: '\n            font-family'
+2025-08-21 18:15:08,367 - INFO - Bulk email campaign completed. Sent: 0, Failed: 0
+2025-08-21 18:15:08,368 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:08] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:15:11,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:14,342 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:16,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:21,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:26,470 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:31,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:36,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:41,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:46,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:51,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:15:56,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:15:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:01,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:06,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:11,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:14,348 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:16,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:21,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:26,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:31,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:36,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:41,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:46,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:51,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:16:56,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:16:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:00,124 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:17:00,222 - INFO -  * Restarting with stat
+2025-08-21 18:17:00,792 - WARNING -  * Debugger is active!
+2025-08-21 18:17:00,799 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:17:01,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:06,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:11,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:14,343 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:16,460 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:21,461 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:22,285 - INFO -  * Detected change in '/Users/uniresa/Documents/CODE/UNIRESA/AUTOMATION/app.py', reloading
+2025-08-21 18:17:22,391 - INFO -  * Restarting with stat
+2025-08-21 18:17:22,975 - WARNING -  * Debugger is active!
+2025-08-21 18:17:22,982 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:17:26,462 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:31,460 - INFO - 127.0.0.1 - - [21/Aug/2025 18:17:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:17:31,994 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:17:31,994 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:17:39,880 - ERROR - Failed to send email to Geneva Hôtel (reservation@genevahoteldouala.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b50e2fa9csm4805495e9.16 - gsmtp')
+2025-08-21 18:17:48,330 - ERROR - Failed to send email to Hôtel Résidence St David (hotelsbelavie@gmail.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3c07487a009sm12253826f8f.11 - gsmtp')
+2025-08-21 18:17:56,895 - ERROR - Failed to send email to ibis Douala (H0839-re1@accor.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3c3c49fe4b6sm6227136f8f.65 - gsmtp')
+2025-08-21 18:18:05,336 - ERROR - Failed to send email to Prodiges Hotel (info@prodigeshotel.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3c0777892basm12109642f8f.56 - gsmtp')
+2025-08-21 18:18:13,886 - ERROR - Failed to send email to HotelPro Enterprise (infos@hotelproenterprise.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3c0771c1aa3sm11776294f8f.32 - gsmtp')
+2025-08-21 18:18:14,344 - INFO - 127.0.0.1 - - [21/Aug/2025 18:18:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:18:22,397 - ERROR - Failed to send email to WDC Aparthotel (banquet@wdcaparthotel.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b50de8a94sm4820175e9.12 - gsmtp')
+2025-08-21 18:18:30,899 - ERROR - Failed to send email to Fini Hotel Limbe (fini@finihotel.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-3c52121313asm2089749f8f.57 - gsmtp')
+2025-08-21 18:18:39,247 - ERROR - Failed to send email to Trésor Hotel (contact@tresor-hotel.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b50e11ab8sm4476695e9.24 - gsmtp')
+2025-08-21 18:18:47,814 - ERROR - Failed to send email to First International Inn Newtown (fini@finihotel.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b4efdd30fsm12789075e9.9 - gsmtp')
+2025-08-21 18:18:56,299 - ERROR - Failed to send email to Hôtel Merina (reservations@hotel-merina.com): (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45b50dfd0e2sm4398925e9.20 - gsmtp')
+2025-08-21 18:18:58,299 - INFO - Progress: 10/10 emails processed
+2025-08-21 18:18:58,300 - INFO - Bulk email campaign completed. Sent: 0, Failed: 10
+2025-08-21 18:18:58,301 - INFO - 127.0.0.1 - - [21/Aug/2025 18:18:58] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:19:01,651 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:03,754 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:03] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:03,759 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:03] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:07,330 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:08,753 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:08] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:13,753 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:13] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:13,761 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:13] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:17,347 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:18,753 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:18] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:22,460 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:24,579 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:27,331 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:29,333 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:32,332 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:34,333 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:37,331 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:39,333 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:42,331 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:43,833 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:43] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:47,350 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:49,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:52,333 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:54,336 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:54] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:57,335 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:19:58,903 - INFO - 127.0.0.1 - - [21/Aug/2025 18:19:58] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:04,339 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:04] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:09,340 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:09] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:14,344 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:14,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:19,344 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:24,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:29,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:34,849 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:39,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:20:44,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:20:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:21:13,846 - INFO - 127.0.0.1 - - [21/Aug/2025 18:21:13] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:21:14,351 - INFO - 127.0.0.1 - - [21/Aug/2025 18:21:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:22:14,364 - INFO - 127.0.0.1 - - [21/Aug/2025 18:22:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:22:14,366 - INFO - 127.0.0.1 - - [21/Aug/2025 18:22:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:23:14,354 - INFO - 127.0.0.1 - - [21/Aug/2025 18:23:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:23:14,356 - INFO - 127.0.0.1 - - [21/Aug/2025 18:23:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:24:14,301 - INFO - 127.0.0.1 - - [21/Aug/2025 18:24:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:24:14,302 - INFO - 127.0.0.1 - - [21/Aug/2025 18:24:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:25:14,323 - INFO - 127.0.0.1 - - [21/Aug/2025 18:25:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:25:14,327 - INFO - 127.0.0.1 - - [21/Aug/2025 18:25:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:26:14,279 - INFO - 127.0.0.1 - - [21/Aug/2025 18:26:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:26:14,296 - INFO - 127.0.0.1 - - [21/Aug/2025 18:26:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:27:14,291 - INFO - 127.0.0.1 - - [21/Aug/2025 18:27:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:27:14,294 - INFO - 127.0.0.1 - - [21/Aug/2025 18:27:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:28:14,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:28:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:28:14,296 - INFO - 127.0.0.1 - - [21/Aug/2025 18:28:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:29:14,292 - INFO - 127.0.0.1 - - [21/Aug/2025 18:29:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:29:14,293 - INFO - 127.0.0.1 - - [21/Aug/2025 18:29:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:30:14,292 - INFO - 127.0.0.1 - - [21/Aug/2025 18:30:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:30:14,294 - INFO - 127.0.0.1 - - [21/Aug/2025 18:30:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:31:14,306 - INFO - 127.0.0.1 - - [21/Aug/2025 18:31:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:31:14,310 - INFO - 127.0.0.1 - - [21/Aug/2025 18:31:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:32:14,344 - INFO - 127.0.0.1 - - [21/Aug/2025 18:32:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:32:14,346 - INFO - 127.0.0.1 - - [21/Aug/2025 18:32:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:33:14,293 - INFO - 127.0.0.1 - - [21/Aug/2025 18:33:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:33:14,294 - INFO - 127.0.0.1 - - [21/Aug/2025 18:33:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:34:14,289 - INFO - 127.0.0.1 - - [21/Aug/2025 18:34:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:34:14,293 - INFO - 127.0.0.1 - - [21/Aug/2025 18:34:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:34:57,279 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.200:5000
+2025-08-21 18:34:57,279 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-21 18:34:57,282 - INFO -  * Restarting with stat
+2025-08-21 18:34:58,026 - WARNING -  * Debugger is active!
+2025-08-21 18:34:58,039 - INFO -  * Debugger PIN: 360-809-119
+2025-08-21 18:35:14,286 - INFO - 127.0.0.1 - - [21/Aug/2025 18:35:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:35:14,288 - INFO - 127.0.0.1 - - [21/Aug/2025 18:35:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:11,920 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:13,689 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:13] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:14,292 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:18,688 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:18] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:24,281 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:27,762 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:29,283 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:30,564 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:30] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 18:36:35,109 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:35,620 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:39,281 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:40,619 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:42,066 - INFO - Received file: sample-data-Hotels.csv
+2025-08-21 18:36:42,073 - INFO - File saved to uploads/sample-data-Hotels.csv
+2025-08-21 18:36:42,090 - INFO - Dataset loaded: 10 rows, 22 columns
+2025-08-21 18:36:42,092 - INFO - Missing required columns: []
+2025-08-21 18:36:42,101 - INFO - Upload successful: 10 hotels, 22 columns
+2025-08-21 18:36:42,102 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:42] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:36:44,782 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:45,020 - INFO - Successfully loaded 10 hotels from dataset
+2025-08-21 18:36:45,020 - INFO - Starting bulk email campaign to 10 hotels
+2025-08-21 18:36:49,283 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:52,933 - INFO - Email sent successfully to Geneva Hôtel (darlington.njikimbi@uniresa.com)
+2025-08-21 18:36:54,285 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:54] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:36:59,610 - INFO - 127.0.0.1 - - [21/Aug/2025 18:36:59] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:37:02,180 - INFO - Email sent successfully to Hôtel Résidence St David (hotelsbelavie@gmail.com)
+2025-08-21 18:37:04,283 - INFO - 127.0.0.1 - - [21/Aug/2025 18:37:04] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:37:08,833 - INFO - 127.0.0.1 - - [21/Aug/2025 18:37:08] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:37:11,230 - INFO - Email sent successfully to ibis Douala (H0839-re1@accor.com)
+2025-08-21 18:37:14,299 - INFO - 127.0.0.1 - - [21/Aug/2025 18:37:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:37:19,282 - INFO - 127.0.0.1 - - [21/Aug/2025 18:37:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:37:20,579 - INFO - Email sent successfully to Prodiges Hotel (info@prodigeshotel.com)
+2025-08-21 18:37:24,432 - INFO - 127.0.0.1 - - [21/Aug/2025 18:37:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:37:29,833 - INFO - Email sent successfully to HotelPro Enterprise (infos@hotelproenterprise.com)
+2025-08-21 18:37:38,977 - INFO - Email sent successfully to WDC Aparthotel (banquet@wdcaparthotel.com)
+2025-08-21 18:37:48,150 - INFO - Email sent successfully to Fini Hotel Limbe (fini@finihotel.com)
+2025-08-21 18:37:57,389 - INFO - Email sent successfully to Trésor Hotel (contact@tresor-hotel.com)
+2025-08-21 18:38:06,560 - INFO - Email sent successfully to First International Inn Newtown (fini@finihotel.com)
+2025-08-21 18:38:10,821 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:10] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:13,895 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:13] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:15,808 - INFO - Email sent successfully to Hôtel Merina (reservations@hotel-merina.com)
+2025-08-21 18:38:17,812 - INFO - Progress: 10/10 emails processed
+2025-08-21 18:38:17,812 - INFO - Bulk email campaign completed. Sent: 10, Failed: 0
+2025-08-21 18:38:17,812 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:17] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:38:19,272 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:21,451 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:24,273 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:26,272 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:29,372 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:31,283 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:34,293 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:34] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:36,273 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:39,589 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:39] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:41,629 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:44,274 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:46,274 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:49,678 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:49] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:51,375 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:54,272 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:54] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:56,270 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:38:59,272 - INFO - 127.0.0.1 - - [21/Aug/2025 18:38:59] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:01,272 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:04,272 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:04] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:06,270 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:09,271 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:09] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:14,279 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:14,282 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:35,883 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:35,932 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:35] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:40,605 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:45,604 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:51,268 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:39:56,266 - INFO - 127.0.0.1 - - [21/Aug/2025 18:39:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:01,270 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:06,266 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:11,265 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:14,282 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:15,983 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:20,606 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:25,603 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:30,603 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:30] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:32,917 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:32] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 18:40:37,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:42,048 - INFO - Received file: sample-data-Hotels.csv
+2025-08-21 18:40:42,055 - INFO - File saved to uploads/sample-data-Hotels.csv
+2025-08-21 18:40:42,062 - INFO - Dataset loaded: 1 rows, 22 columns
+2025-08-21 18:40:42,062 - INFO - Missing required columns: []
+2025-08-21 18:40:42,064 - INFO - Upload successful: 1 hotels, 22 columns
+2025-08-21 18:40:42,065 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:42] "POST /upload-dataset HTTP/1.1" 200 -
+2025-08-21 18:40:42,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:47,966 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:40:48,869 - INFO - Successfully loaded 1 hotels from dataset
+2025-08-21 18:40:48,869 - INFO - Starting bulk email campaign to 1 hotels
+2025-08-21 18:40:56,421 - INFO - Email sent successfully to Geneva Hôtel (yannickdjoa@uniresa.com)
+2025-08-21 18:40:58,422 - INFO - Bulk email campaign completed. Sent: 1, Failed: 0
+2025-08-21 18:40:58,423 - INFO - 127.0.0.1 - - [21/Aug/2025 18:40:58] "POST /send-bulk-emails HTTP/1.1" 200 -
+2025-08-21 18:41:02,966 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:07,966 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:12,964 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:14,281 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:17,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:22,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:27,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:32,964 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:37,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:42,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:47,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:52,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:41:57,964 - INFO - 127.0.0.1 - - [21/Aug/2025 18:41:57] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:02,964 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:07,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:07] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:12,963 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:14,269 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:17,964 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:17] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:22,963 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:27,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:32,965 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:37,995 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:44,050 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:44] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:48,258 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:48] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:53,258 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:53] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:42:58,257 - INFO - 127.0.0.1 - - [21/Aug/2025 18:42:58] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:03,257 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:03] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:08,257 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:08] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:13,256 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:13] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:14,267 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:18,257 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:18] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:23,254 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:23] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:27,962 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:32,963 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:32] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:37,963 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:37] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:42,962 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:42] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:48,260 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:48] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:53,551 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:53] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:43:58,550 - INFO - 127.0.0.1 - - [21/Aug/2025 18:43:58] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 18:44:03,546 - INFO - 127.0.0.1 - - [21/Aug/2025 18:44:03] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:31:28,224 - INFO - 127.0.0.1 - - [21/Aug/2025 19:31:28] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:31:33,247 - INFO - 127.0.0.1 - - [21/Aug/2025 19:31:33] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:00,184 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:00] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:03,521 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:03] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:09,507 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:09] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:14,512 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:14] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:19,510 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:24,501 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:24] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 19:53:29,488 - INFO - 127.0.0.1 - - [21/Aug/2025 19:53:29] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:19:25,234 - INFO - 127.0.0.1 - - [21/Aug/2025 20:19:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:19:25,235 - INFO - 127.0.0.1 - - [21/Aug/2025 20:19:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:20:25,234 - INFO - 127.0.0.1 - - [21/Aug/2025 20:20:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:20:25,235 - INFO - 127.0.0.1 - - [21/Aug/2025 20:20:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:21:25,545 - INFO - 127.0.0.1 - - [21/Aug/2025 20:21:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:21:25,547 - INFO - 127.0.0.1 - - [21/Aug/2025 20:21:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:23:48,948 - INFO - 127.0.0.1 - - [21/Aug/2025 20:23:48] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:23:50,944 - INFO - 127.0.0.1 - - [21/Aug/2025 20:23:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:23:55,945 - INFO - 127.0.0.1 - - [21/Aug/2025 20:23:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:01,233 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:06,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:11,229 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:16,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:20,943 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:20] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:27,249 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:27,250 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:31,229 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:36,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:41,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:46,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:51,229 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:24:56,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:24:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:01,230 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:06,229 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:11,229 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:16,437 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:21,242 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:27,244 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:25:27,257 - INFO - 127.0.0.1 - - [21/Aug/2025 20:25:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:26:27,242 - INFO - 127.0.0.1 - - [21/Aug/2025 20:26:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:26:27,243 - INFO - 127.0.0.1 - - [21/Aug/2025 20:26:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:27:11,945 - INFO - 127.0.0.1 - - [21/Aug/2025 20:27:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:27:15,941 - INFO - 127.0.0.1 - - [21/Aug/2025 20:27:15] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:27:27,251 - INFO - 127.0.0.1 - - [21/Aug/2025 20:27:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:28:27,246 - INFO - 127.0.0.1 - - [21/Aug/2025 20:28:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:25,544 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:26,657 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:31,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:36,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:41,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:46,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:51,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:29:56,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:29:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:01,646 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:06,645 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:11,645 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:11] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:16,644 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:16] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:21,644 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:21] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:26,643 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:26] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:31,644 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:36,644 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:41,643 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:46,644 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:46] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:51,644 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:51] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:30:56,645 - INFO - 127.0.0.1 - - [21/Aug/2025 20:30:56] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:31:01,643 - INFO - 127.0.0.1 - - [21/Aug/2025 20:31:01] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:31:05,670 - INFO - 127.0.0.1 - - [21/Aug/2025 20:31:05] "GET / HTTP/1.1" 200 -
+2025-08-21 20:33:35,458 - INFO - 127.0.0.1 - - [21/Aug/2025 20:33:35] "GET /email-automation HTTP/1.1" 200 -
+2025-08-21 20:33:40,610 - INFO - 127.0.0.1 - - [21/Aug/2025 20:33:40] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:33:45,610 - INFO - 127.0.0.1 - - [21/Aug/2025 20:33:45] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:33:50,611 - INFO - 127.0.0.1 - - [21/Aug/2025 20:33:50] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:33:55,610 - INFO - 127.0.0.1 - - [21/Aug/2025 20:33:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:02,986 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:06,220 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:06] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:12,991 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:12] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:19,227 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:19] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:22,025 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:22] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:25,621 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:25] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:31,224 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:31] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:36,226 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:36] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:41,673 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:41] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:47,733 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:47] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:52,884 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:52] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:34:55,624 - INFO - 127.0.0.1 - - [21/Aug/2025 20:34:55] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:35:02,999 - INFO - 127.0.0.1 - - [21/Aug/2025 20:35:02] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:35:27,228 - INFO - 127.0.0.1 - - [21/Aug/2025 20:35:27] "GET /email-status HTTP/1.1" 200 -
+2025-08-21 20:36:27,225 - INFO - 127.0.0.1 - - [21/Aug/2025 20:36:27] "GET /email-status HTTP/1.1" 200 -
